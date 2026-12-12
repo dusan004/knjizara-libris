@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Page Title</title>
+  <link rel='stylesheet' href='../css/main.css'>
+  <link rel='stylesheet' href='../css/topAuthors.css'>
+  <script defer src="../json/books.js"></script>
+  <script defer src="../scripts/main.js"></script>
+  <script defer src="../scripts/topAuthors.js"></script>
+</head>
+<body>
+
+  <div id="welcome-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <div id="modal-header">
+          <span id="modal-title">LIBRIS</span>
+          <span id="close-modal-btn">✖</span>
+        </div>
+        <div id="modal-body">
+          <p>Dobrodosli <em></em>! <br><br> Istrazite nasu bogatu ponudu knjiga koje Vas interesuju!</p><br>
+          <button id="discover-btn-modal">Istrazi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="profile-modal"></div>
+
+  <div id="must-login-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>!</span>
+        <b>Morate biti prijavljeni!</b>
+        <button id="login-btn-modal">Prijavi se</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="book-in-favorites-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>!</span>
+        <b>Ova knjiga je oznacena kao omiljena!</b>
+      </div>
+    </div>
+  </div>
+
+  <div id="no-fav-books-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>!</span>
+        <b>Nema knjiga koje su oznacene kao omiljene ; ⟮</b>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="inner-wrapper">
+      <div class="container">
+        <div class="logo-box" id="logo-box"></div>
+        <div class="search-box">
+          <input type="text" placeholder="Pretražite knjige" id="searchInput">
+          <span>
+            <span id="searchIcon"></span>
+          </span>
+          <div id="searchedProductsBox"></div>
+        </div>
+        <div class="buttonsWrapper">
+          <button id="prijavi-se-btn">
+            <img src="../images/icons/userIcon.webp" alt="userIcon">
+            <span>Prijavi se</span>
+          </button>
+          <button id="omiljeno-btn">
+            <img src="../images/icons/favoritesIcon.webp" alt="favoritesIcon">
+            <span>Omiljeno</span>
+          </button>
+          <button id="korpa-btn">
+            <img src="../images/icons/cartIcon.webp" alt="cartIcon"> 
+            <span id="cart-quantity">0</span> 
+            <span>Korpa</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="t-a-books-section">
+    <div class="inner-wrapper">
+      <h1 id="author-name"></h1>
+      <div class="container" id="books-wrapper">
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

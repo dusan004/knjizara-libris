@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Page Title</title>
+  <link rel='stylesheet' href='css/main.css'>
+  <script defer src="json/books.js"></script>
+  <script defer src="scripts/main.js"></script>
+</head>
+<body>
+
+  <div id="welcome-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <div id="modal-header">
+          <span id="modal-title">LIBRIS</span> 
+          <span id="close-modal-btn">✖</span>
+        </div>
+        <div id="modal-body">
+          <p>Dobrodosli <em></em>! <br><br> Istrazite nasu bogatu ponudu knjiga koje Vas interesuju!</p><br>
+          <button id="discover-btn-modal">Istrazi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="profile-modal"></div>
+
+  <div id="must-login-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>!</span>
+        <b>Morate biti prijavljeni!</b>
+        <button id="login-btn-modal">Prijavi se</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="book-in-favorites-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>!</span>
+        <b>Ova knjiga je oznacena kao omiljena!</b>
+      </div>
+    </div>
+  </div>
+
+  <div id="no-fav-books-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>!</span>
+        <b>Nema knjiga koje su oznacene kao omiljene ; ⟮</b>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="inner-wrapper">
+      <div class="container">
+        <div class="logo-box" id="logo-box"></div>
+        <div class="search-box">
+          <input type="text" placeholder="Pretražite knjige" id="searchInput">
+          <span>
+            <span id="searchIcon"></span>
+          </span>
+          <div id="searchedProductsBox"></div>
+        </div>
+        <div class="buttonsWrapper">
+          <button id="prijavi-se-btn">
+            <img src="images/icons/userIcon.webp" alt="userIcon">
+            <span>Prijavi se</span>
+          </button>
+          <button id="omiljeno-btn">
+            <img src="images/icons/favoritesIcon.webp" alt="favoritesIcon">
+            <span>Omiljeno</span>
+          </button>
+          <button id="korpa-btn">
+            <img src="images/icons/cartIcon.webp" alt="cartIcon"> 
+            <span id="cart-quantity">0</span> 
+            <span>Korpa</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="hero-section">
+    <div class="inner-wrapper">
+      <div class="container">
+        <span>Novo u ponudi</span>
+        <h1>Pronađi priču koja te pokreće</h1>
+        <em>Istražite hiljade naslova vodećih domaćih i svetskih pisaca uz brzu dostavu na Vašu adresu.
+        </em>
+        <a href="#discount-products-wrapper" id="cta-btn-hero">Istraži izdanja</a>
+        <hr>
+        <div class="stats-box">
+          <div class="stat">
+            <b>10,000+</b>
+            <span>Naslova</span>
+          </div>
+          <div class="stat">
+            <b>4,9/5</b>
+            <span>Ocena čitalaca</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-wrapper" id="discount-products-wrapper">
+    <b>Knjige na popustu</b>
+    <div class="inner-wrapper">
+      <div class="container"> 
+        <div class="child-wrapper discount-products-wrapper"> 
+
+        </div>
+      </div>
+    </div>
+    <div class="dots-wrapper">
+      <a class="dot-box selected-dot" data-num="1" href="#discount-products-wrapper"></a>
+      <a class="dot-box" data-num="2" href="#discount-products-wrapper"></a>
+      <a class="dot-box" data-num="3" href="#discount-products-wrapper"></a>
+    </div>
+  </section>
+
+  <section id="top-authors-section">
+    <div class="inner-wrapper">
+      <b>Top autori</b>
+      <div class="container">
+        <div class="top-author-wrapper" data-author="Donato Karizi">
+          <div class="details-wrapper">
+            <h2>Donato Karizi</h2>
+            <em>
+              „Postoje mesta na kojima se zlo nakupi i ostane da lebdI u vazduhu, čekajući sledećeg prolaznika koji će ga udahnuti.”
+              <br><br>
+              — Iz romana „Lovac na duše”
+            </em>
+          </div>
+          <div class="img-wrapper">
+            <img src="images/products/knjigaLovacNaDuse.webp" alt="Vladar iz senke knjiga">
+          </div>
+        </div>
+        <div class="top-author-wrapper" data-author="Miodrag Majić">
+          <div class="details-wrapper">
+            <h2>Miodrag Majić</h2>
+            <em>
+              „Najveća opasnost ne preti nam od onih koji čine zlo, već od onih koji gledaju i ćute.”
+              <br><br>
+              — Iz romana „Deca zla”
+            </em>
+          </div>
+          <div class="img-wrapper">
+            <img src="images/products/knjigaDecaZla.webp" alt="Vladar iz senke knjiga">
+          </div>
+        </div>
+        <div class="top-author-wrapper" data-author="Stiven King">
+          <div class="details-wrapper">
+            <h2>Stiven King</h2>
+            <em>
+              „Monstrumi su stvarni, i duhovi su stvarni takođe. Žive unutar nas, i ponekad, oni pobede.”
+              <br><br>
+              — Iz romana „Isijavanje”
+            </em>
+          </div>
+          <div class="img-wrapper">
+            <img src="images/products/knjigaIsijavanje.webp" alt="Vladar iz senke knjiga">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="inner-wrapper">
+      <div class="container">
+        <div class="logo-msg-wrapper">
+          <img src="images/backgrounds/librisLogo.webp" alt="logo">
+          <em>Tvoja omiljena online knjižara za <br> pronalaženje novih svetova i autora.</em>
+        </div>
+        <div class="icons-wrapper">
+          <div class="icon-box">
+            <img src="images/icons/githubIcon.webp" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+    <b>&copy; 2026 LIBRIS</b>
+  </footer>
+
+</body>
+</html>
+

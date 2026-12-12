@@ -1,0 +1,63 @@
+
+#favorite-books-stat{
+  margin-top: 120px;
+}
+
+#favorite-books-stat .inner-wrapper{
+  margin: 0 auto;
+  max-width: 950px;
+  padding: 8px 0;
+}
+
+#favorite-books-stat .container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 12px;
+}
+
+#favorite-books-wrapper{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+#favorite-books-wrapper .bookBox{
+  width: 280px;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+#favorite-books-wrapper .img-wrapper{
+  width: 80%;
+}
+
+#favorite-books-stat .stats-wrapper{
+  display: flex;
+  gap: 15px;
+  margin: 16px 0;
+  color: #1F2937;
+  border: 3px dashed #0a8177;
+  padding: 8px 16px;
+  border-radius: 15px;
+}
+
+.stats-wrapper span{
+  color: #0a8177;
+}
+
+#msg-no-fav-books{
+  max-width: fit-content;
+  margin: 0 auto;
+  color: #1F2937;
+  display: none;
+  padding: 10px;
+  text-align: center;
+}

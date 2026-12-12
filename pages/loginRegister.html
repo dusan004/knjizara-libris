@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+  <html lang='en'>
+  <head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='../css/loginRegister.css'>
+    <script defer src="../scripts/loginRegister.js"></script>
+  </head>
+  <body>
+
+  <section id="form-wrapper">
+    <div id="inner-wrapper">
+      <div id="parent-container">
+        <div id="child-container">
+          <form class="child-box" id="form-login">
+            <h1>Login</h1>
+            <div class="wrapper">
+              <label>Email adresa: </label><br>
+              <input type="text" id="emailLogin" placeholder="Email adresa">
+            </div>
+            <div class="wrapper">
+              <label>Lozinka: </label><br>
+              <input type="text" id="lozinkaEmail" placeholder="Lozinka">
+            </div>
+            <div id="greskaLogin"></div>
+            <button type="button" id="login-btn">Uloguj se</button>
+            <button type="button" id="login-as-guest-btn">Uloguj se kao gost</button>
+            <hr>
+            <div id="dont-have-acc-box">
+              <em>Nemate kreiran nalog?</em>
+              <button type="button" id="swipe-to-register-form-btn">Registruj se &nbsp;&nbsp;►</button>
+            </div>
+          </form>
+          <form class="child-box" id="form-register">
+            <h1>Registracija korisnika</h1>
+            <div class="wrapper">
+              <label>Ime i prezime:</label><br>
+              <input type="text" id="imePrezime" name="ime_prezime" placeholder="Ime i prezime">
+              <p class="error-msg"></p>
+            </div>
+            <div class="wrapper">
+              <label>Korisnicko ime:</label><br>
+              <input type="text" id="korisnickoIme" name="korisnicko_ime" placeholder="Korisnicko ime">
+              <p class="error-msg"></p>
+            </div>
+            <div class="wrapper">
+              <label>Email adresa:</label><br>
+              <input type="text" id="emailAdresa" name="email" placeholder="Email adresa">
+              <p class="error-msg"></p>
+            </div>
+            <div class="wrapper">
+              <label>Lozinka:</label><br>
+              <input type="text" id="lozinka" name="lozinka" placeholder="Lozinka">
+              <p class="error-msg"></p>
+            </div>
+            <div class="wrapper">
+              <label>Ponovi loziku:</label><br>
+              <input type="text" id="ponoviLozinku" name="ponovi_lozinku" placeholder="Ponovi lozinku">
+              <p class="error-msg"></p>
+            </div>
+            <div class="btns-wrapper">
+              <button type="button" id="swipe-to-login-form-btn">◄ &nbsp;Uloguj se</button>
+              <button type="button" id="register-btn">Registruj se</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <div id="successfull-register-modal">
+    <div class="inner-wrapper">
+      <div class="container">
+        <b>✔</b>
+        Uspesno ste se registrovali!
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>

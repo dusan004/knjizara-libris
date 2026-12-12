@@ -1,0 +1,224 @@
+
+#book-details-section{
+  margin-top: 120px;
+}
+
+#book-details-section .inner-wrapper{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px 0;
+  /* border: 1px solid red; */
+}
+
+#book-details-section .container{
+  display: flex;
+  gap: 40px;
+  padding: 0 12px;
+}
+
+#book-img-wrapper{
+  width: 450px;
+  border: 2px solid #0D9488;
+  padding: 15px;
+  background-color: #FFFFFF;
+  position: relative;
+  height: 100%;
+}
+
+#book-img-wrapper img{
+  width: 100%;
+}
+
+#discount-percent{
+  position: absolute;
+  background-color: #F59E0B;
+  padding: 6px 14px;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+  top: 15px;
+  right: 5px;
+}
+
+#details-wrapper{
+  font-size: 105%;
+  /* border: 2px solid blue; */
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  width: fit-content;
+}
+
+#genres-wrapper{
+  width: fit-content;
+  border-bottom: 2px solid #0D9488;
+}
+
+h1{
+  margin: 16px 0;
+  font-size: 210%;
+}
+
+#isbn-code-wrapper,
+#author-publisher-wrapper{
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+  font-size: 95%;
+  color: #1F2937;
+}
+
+#short-description{
+  margin-top: 16px;
+}
+
+#show-more-btn, 
+#add-to-cart-btn{
+  font-weight: 600;
+  padding: 12px 20px;
+  background-color: #0D9488;
+  border-radius: 12px;
+  border: none;
+  color: #FFFFFF;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+  margin-top: 16px;
+}
+
+#show-more-btn:hover, 
+#add-to-cart-btn:hover{
+  background-color: #0a8177;
+}
+
+#full-description{
+  margin-top: 16px;
+  font-size: 0.9em;
+}
+
+.invisible{
+  display: none !important;
+}
+
+#prices-box{
+  border: 2px solid #0a8177;
+  padding: 12px 20px;
+  border-bottom-left-radius: 35px;
+  border-top-right-radius: 35px;
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 16px auto;
+}
+
+#prices-box del{
+  font-size: 0.9em;
+  color: #1F2937;
+}
+
+#prices-box b{
+  font-size: 1.6em;
+  color: #0a8177;
+}
+
+#prices-box em{
+  font-size: 0.9em;
+  color: #0D9488;
+}
+
+#btns-wrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#add-to-favorites-btn{
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  border: none;
+  color: #FFFFFF;
+  border: 2px solid #5d5d5d;
+  position: relative;
+  background-image: url(../images/icons/favoritesIcon.webp);
+  background-repeat: no-repeat;
+  background-size: contain;
+  cursor: pointer;
+}
+
+#add-to-favorites-btn:hover{
+  background-color: #F9FAFB;
+}
+
+#add-to-cart-btn, #declaration-btn{
+  margin: 0;
+  width: 30%
+}
+
+#declaration-btn{
+  font-weight: 600;
+  padding: 12px 20px;
+  background-color: #000;
+  border-radius: 12px;
+  border: none;
+  color: #FFFFFF;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+#declaration-btn:hover{
+  background-color: #2a3647;
+}
+
+#declaration-table{
+  border: 2px solid #0a8177;
+  text-align: center;
+  margin-top: 16px;
+}
+
+td{
+  border-bottom: 2px dotted #0a8177;
+  width: 50%;
+  padding: 5px;
+}
+
+@media (max-width: 850px) {
+  #book-details-section .container{
+    flex-direction: column;
+    align-items: center;
+  }
+  #book-img-wrapper{
+    width: 350px;
+  }
+}
+
+@media (max-width: 550px) {
+  #book-details-section{
+    margin-top: 180px;
+  }
+  #book-img-wrapper{
+    width: 300px;
+  } 
+  #isbn-code-wrapper,
+  #author-publisher-wrapper{
+    flex-direction: column;
+    gap: 3px;
+  }
+  #btns-wrapper{
+    flex-direction: column;
+  }
+  #add-to-cart-btn, #declaration-btn{
+    width: 60%
+  }
+}
+
+@media (max-width: 370px) {
+  #book-details-section{
+    margin-top: 150px;
+  }
+}
